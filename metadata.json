@@ -1,0 +1,6 @@
+{
+  "name": "Cinematic Space-Travel Landing Page",
+  "description": "A cinematic deep-space exploration landing page featuring looping background videos with custom crossfade, a liquid-glass design system, and word-by-word blur typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
