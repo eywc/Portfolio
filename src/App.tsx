@@ -84,7 +84,7 @@ export default function App() {
                 href="mailto:advikyadav263@gmail.com"
                 className="font-mono text-base md:text-lg text-white font-medium hover:text-white/80 transition-colors underline decoration-white/30 underline-offset-4 break-all"
               >
-                advikyadav263@gmail.com
+                advik@arceusx.bond
               </a>
               <button
                 type="button"
