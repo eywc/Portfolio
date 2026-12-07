@@ -61,7 +61,7 @@ export function ContactSection() {
             href="mailto:advikyadav263@gmail.com"
             className="font-mono text-xl md:text-2xl text-white font-medium hover:text-white/80 transition-colors underline decoration-white/30 underline-offset-8 break-all"
           >
-            advikyadav263@gmail.com
+            advik@arceusx.bond
           </a>
 
           <div className="flex flex-wrap items-center justify-center gap-4 mt-2 w-full">
