@@ -58,7 +58,7 @@ export function ContactSection() {
           </div>
 
           <a
-            href="mailto:advikyadav263@gmail.com"
+            href="mailto:advik@arceusx.bond"
             className="font-mono text-xl md:text-2xl text-white font-medium hover:text-white/80 transition-colors underline decoration-white/30 underline-offset-8 break-all"
           >
             advik@arceusx.bond
@@ -83,7 +83,7 @@ export function ContactSection() {
             </button>
 
             <a
-              href="mailto:advikyadav263@gmail.com?subject=Project%20Collaboration%20with%20Advik"
+              href="mailto:advik@arceusx.bond?subject=Project%20Collaboration%20with%20Advik"
               className="bg-white text-black font-body font-medium rounded-full px-7 py-3 text-sm flex items-center justify-center gap-2 hover:bg-white/90 active:scale-95 transition cursor-pointer"
             >
               <span>Compose Email</span>
