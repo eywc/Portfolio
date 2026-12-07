@@ -12,7 +12,7 @@ export default function App() {
   const [copied, setCopied] = useState(false);
 
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText('advikyadav263@gmail.com');
+    navigator.clipboard.writeText('advik@arceusx.bond');
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
