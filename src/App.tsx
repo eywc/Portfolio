@@ -81,7 +81,7 @@ export default function App() {
                 Primary Inquiries
               </span>
               <a
-                href="mailto:advikyadav263@gmail.com"
+                href="mailto:advik@arceusx.bond"
                 className="font-mono text-base md:text-lg text-white font-medium hover:text-white/80 transition-colors underline decoration-white/30 underline-offset-4 break-all"
               >
                 advik@arceusx.bond
@@ -106,7 +106,7 @@ export default function App() {
             {/* Direct Mail Action Button */}
             <div className="flex flex-col gap-2.5">
               <a
-                href="mailto:advikyadav263@gmail.com"
+                href="mailto:advik@arceusx.bond"
                 className="w-full bg-white text-black font-body font-medium rounded-full py-3 text-sm flex items-center justify-center gap-2 hover:bg-white/90 active:scale-[0.98] transition cursor-pointer"
               >
                 <span>Compose Email Now</span>
